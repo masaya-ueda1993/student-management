@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" width="1440" height="760" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" fill="#22262E"><title>Score Manager の ER図</title><rect width="1440" height="760" fill="#fff"/><rect x="40" y="470" width="380" height="250" fill="#fff" stroke="#5C84B4" stroke-width="1.5"/><rect x="40" y="470" width="380" height="40" fill="#E9EFF6" stroke="#5C84B4" stroke-width="1.5"/><text x="54" y="496" font-size="17" font-weight="700" fill="#2F5488">users（教員）</text>
+<text x="54" y="530" font-size="12" font-weight="700" fill="#2F5488">PK</text><text x="86" y="530" font-size="14" font-weight="700">id</text><text x="212" y="530" font-size="13" fill="#4A5462">int</text><text x="312" y="530" font-size="13">ID</text>
+<line x1="40" y1="540" x2="420" y2="540" stroke="#D5DDE7"/>
+<text x="54" y="560" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="560" font-size="14" font-weight="400">last_name</text><text x="212" y="560" font-size="13" fill="#4A5462">varchar(50)</text><text x="312" y="560" font-size="13">姓</text>
+<line x1="40" y1="570" x2="420" y2="570" stroke="#D5DDE7"/>
+<text x="54" y="590" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="590" font-size="14" font-weight="400">first_name</text><text x="212" y="590" font-size="13" fill="#4A5462">varchar(50)</text><text x="312" y="590" font-size="13">名</text>
+<line x1="40" y1="600" x2="420" y2="600" stroke="#D5DDE7"/>
+<text x="54" y="620" font-size="12" font-weight="700" fill="#2F5488">UQ</text><text x="86" y="620" font-size="14" font-weight="400">email</text><text x="212" y="620" font-size="13" fill="#4A5462">varchar(255)</text><text x="312" y="620" font-size="13">メールアドレス</text>
+<line x1="40" y1="630" x2="420" y2="630" stroke="#D5DDE7"/>
+<text x="54" y="650" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="650" font-size="14" font-weight="400">password</text><text x="212" y="650" font-size="13" fill="#4A5462">varchar(255)</text><text x="312" y="650" font-size="13">パスワード</text>
+<line x1="40" y1="660" x2="420" y2="660" stroke="#D5DDE7"/>
+<text x="54" y="680" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="680" font-size="14" font-weight="400">created_at</text><text x="212" y="680" font-size="13" fill="#4A5462">datetime</text><text x="312" y="680" font-size="13">作成日時</text>
+<line x1="40" y1="690" x2="420" y2="690" stroke="#D5DDE7"/>
+<text x="54" y="710" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="710" font-size="14" font-weight="400">updated_at</text><text x="212" y="710" font-size="13" fill="#4A5462">datetime</text><text x="312" y="710" font-size="13">更新日時</text>
+<rect x="40" y="40" width="380" height="400" fill="#fff" stroke="#5C84B4" stroke-width="1.5"/><rect x="40" y="40" width="380" height="40" fill="#E9EFF6" stroke="#5C84B4" stroke-width="1.5"/><text x="54" y="66" font-size="17" font-weight="700" fill="#2F5488">students（生徒）</text>
+<text x="54" y="100" font-size="12" font-weight="700" fill="#2F5488">PK</text><text x="86" y="100" font-size="14" font-weight="700">id</text><text x="212" y="100" font-size="13" fill="#4A5462">int</text><text x="312" y="100" font-size="13">ID</text>
+<line x1="40" y1="110" x2="420" y2="110" stroke="#D5DDE7"/>
+<text x="54" y="130" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="130" font-size="14" font-weight="400">class</text><text x="212" y="130" font-size="13" fill="#4A5462">varchar(1)</text><text x="312" y="130" font-size="13">クラス</text>
+<line x1="40" y1="140" x2="420" y2="140" stroke="#D5DDE7"/>
+<text x="54" y="160" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="160" font-size="14" font-weight="400">class_no</text><text x="212" y="160" font-size="13" fill="#4A5462">smallint</text><text x="312" y="160" font-size="13">クラス番号</text>
+<line x1="40" y1="170" x2="420" y2="170" stroke="#D5DDE7"/>
+<text x="54" y="190" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="190" font-size="14" font-weight="400">last_name</text><text x="212" y="190" font-size="13" fill="#4A5462">varchar(50)</text><text x="312" y="190" font-size="13">姓</text>
+<line x1="40" y1="200" x2="420" y2="200" stroke="#D5DDE7"/>
+<text x="54" y="220" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="220" font-size="14" font-weight="400">first_name</text><text x="212" y="220" font-size="13" fill="#4A5462">varchar(50)</text><text x="312" y="220" font-size="13">名</text>
+<line x1="40" y1="230" x2="420" y2="230" stroke="#D5DDE7"/>
+<text x="54" y="250" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="250" font-size="14" font-weight="400">last_name_kana</text><text x="212" y="250" font-size="13" fill="#4A5462">varchar(50)</text><text x="312" y="250" font-size="13">ふりがな（姓）</text>
+<line x1="40" y1="260" x2="420" y2="260" stroke="#D5DDE7"/>
+<text x="54" y="280" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="280" font-size="14" font-weight="400">first_name_kana</text><text x="212" y="280" font-size="13" fill="#4A5462">varchar(50)</text><text x="312" y="280" font-size="13">ふりがな（名）</text>
+<line x1="40" y1="290" x2="420" y2="290" stroke="#D5DDE7"/>
+<text x="54" y="310" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="310" font-size="14" font-weight="400">gender</text><text x="212" y="310" font-size="13" fill="#4A5462">tinyint</text><text x="312" y="310" font-size="13">性別</text>
+<line x1="40" y1="320" x2="420" y2="320" stroke="#D5DDE7"/>
+<text x="54" y="340" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="340" font-size="14" font-weight="400">birth_date</text><text x="212" y="340" font-size="13" fill="#4A5462">date</text><text x="312" y="340" font-size="13">生年月日</text>
+<line x1="40" y1="350" x2="420" y2="350" stroke="#D5DDE7"/>
+<text x="54" y="370" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="370" font-size="14" font-weight="400">photo_url</text><text x="212" y="370" font-size="13" fill="#4A5462">varchar(255)</text><text x="312" y="370" font-size="13">写真</text>
+<line x1="40" y1="380" x2="420" y2="380" stroke="#D5DDE7"/>
+<text x="54" y="400" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="400" font-size="14" font-weight="400">created_at</text><text x="212" y="400" font-size="13" fill="#4A5462">datetime</text><text x="312" y="400" font-size="13">作成日時</text>
+<line x1="40" y1="410" x2="420" y2="410" stroke="#D5DDE7"/>
+<text x="54" y="430" font-size="12" font-weight="700" fill="#2F5488"></text><text x="86" y="430" font-size="14" font-weight="400">updated_at</text><text x="212" y="430" font-size="13" fill="#4A5462">datetime</text><text x="312" y="430" font-size="13">更新日時</text>
+<rect x="530" y="150" width="380" height="250" fill="#fff" stroke="#5C84B4" stroke-width="1.5"/><rect x="530" y="150" width="380" height="40" fill="#E9EFF6" stroke="#5C84B4" stroke-width="1.5"/><text x="544" y="176" font-size="17" font-weight="700" fill="#2F5488">scores（点数）</text>
+<text x="544" y="210" font-size="12" font-weight="700" fill="#2F5488">PK</text><text x="576" y="210" font-size="14" font-weight="700">id</text><text x="702" y="210" font-size="13" fill="#4A5462">int</text><text x="802" y="210" font-size="13">ID</text>
+<line x1="530" y1="220" x2="910" y2="220" stroke="#D5DDE7"/>
+<text x="544" y="240" font-size="12" font-weight="700" fill="#2F5488">FK</text><text x="576" y="240" font-size="14" font-weight="700">student_id</text><text x="702" y="240" font-size="13" fill="#4A5462">int</text><text x="802" y="240" font-size="13">生徒ID</text>
+<line x1="530" y1="250" x2="910" y2="250" stroke="#D5DDE7"/>
+<text x="544" y="270" font-size="12" font-weight="700" fill="#2F5488">FK</text><text x="576" y="270" font-size="14" font-weight="700">test_id</text><text x="702" y="270" font-size="13" fill="#4A5462">int</text><text x="802" y="270" font-size="13">テストID</text>
+<line x1="530" y1="280" x2="910" y2="280" stroke="#D5DDE7"/>
+<text x="544" y="300" font-size="12" font-weight="700" fill="#2F5488">FK</text><text x="576" y="300" font-size="14" font-weight="700">subject_id</text><text x="702" y="300" font-size="13" fill="#4A5462">int</text><text x="802" y="300" font-size="13">科目ID</text>
+<line x1="530" y1="310" x2="910" y2="310" stroke="#D5DDE7"/>
+<text x="544" y="330" font-size="12" font-weight="700" fill="#2F5488"></text><text x="576" y="330" font-size="14" font-weight="400">score</text><text x="702" y="330" font-size="13" fill="#4A5462">tinyint</text><text x="802" y="330" font-size="13">点数</text>
+<line x1="530" y1="340" x2="910" y2="340" stroke="#D5DDE7"/>
+<text x="544" y="360" font-size="12" font-weight="700" fill="#2F5488"></text><text x="576" y="360" font-size="14" font-weight="400">created_at</text><text x="702" y="360" font-size="13" fill="#4A5462">datetime</text><text x="802" y="360" font-size="13">作成日時</text>
+<line x1="530" y1="370" x2="910" y2="370" stroke="#D5DDE7"/>
+<text x="544" y="390" font-size="12" font-weight="700" fill="#2F5488"></text><text x="576" y="390" font-size="14" font-weight="400">updated_at</text><text x="702" y="390" font-size="13" fill="#4A5462">datetime</text><text x="802" y="390" font-size="13">更新日時</text>
+<rect x="1020" y="40" width="380" height="190" fill="#fff" stroke="#5C84B4" stroke-width="1.5"/><rect x="1020" y="40" width="380" height="40" fill="#E9EFF6" stroke="#5C84B4" stroke-width="1.5"/><text x="1034" y="66" font-size="17" font-weight="700" fill="#2F5488">tests（テスト）</text>
+<text x="1034" y="100" font-size="12" font-weight="700" fill="#2F5488">PK</text><text x="1066" y="100" font-size="14" font-weight="700">id</text><text x="1192" y="100" font-size="13" fill="#4A5462">int</text><text x="1292" y="100" font-size="13">ID</text>
+<line x1="1020" y1="110" x2="1400" y2="110" stroke="#D5DDE7"/>
+<text x="1034" y="130" font-size="12" font-weight="700" fill="#2F5488"></text><text x="1066" y="130" font-size="14" font-weight="400">test_cd</text><text x="1192" y="130" font-size="13" fill="#4A5462">tinyint</text><text x="1292" y="130" font-size="13">テストの種類</text>
+<line x1="1020" y1="140" x2="1400" y2="140" stroke="#D5DDE7"/>
+<text x="1034" y="160" font-size="12" font-weight="700" fill="#2F5488"></text><text x="1066" y="160" font-size="14" font-weight="400">test_date</text><text x="1192" y="160" font-size="13" fill="#4A5462">date</text><text x="1292" y="160" font-size="13">実施日</text>
+<line x1="1020" y1="170" x2="1400" y2="170" stroke="#D5DDE7"/>
+<text x="1034" y="190" font-size="12" font-weight="700" fill="#2F5488"></text><text x="1066" y="190" font-size="14" font-weight="400">created_at</text><text x="1192" y="190" font-size="13" fill="#4A5462">datetime</text><text x="1292" y="190" font-size="13">作成日時</text>
+<line x1="1020" y1="200" x2="1400" y2="200" stroke="#D5DDE7"/>
+<text x="1034" y="220" font-size="12" font-weight="700" fill="#2F5488"></text><text x="1066" y="220" font-size="14" font-weight="400">updated_at</text><text x="1192" y="220" font-size="13" fill="#4A5462">datetime</text><text x="1292" y="220" font-size="13">更新日時</text>
+<rect x="1020" y="330" width="380" height="190" fill="#fff" stroke="#5C84B4" stroke-width="1.5"/><rect x="1020" y="330" width="380" height="40" fill="#E9EFF6" stroke="#5C84B4" stroke-width="1.5"/><text x="1034" y="356" font-size="17" font-weight="700" fill="#2F5488">subjects（科目）</text>
+<text x="1034" y="390" font-size="12" font-weight="700" fill="#2F5488">PK</text><text x="1066" y="390" font-size="14" font-weight="700">id</text><text x="1192" y="390" font-size="13" fill="#4A5462">int</text><text x="1292" y="390" font-size="13">ID</text>
+<line x1="1020" y1="400" x2="1400" y2="400" stroke="#D5DDE7"/>
+<text x="1034" y="420" font-size="12" font-weight="700" fill="#2F5488"></text><text x="1066" y="420" font-size="14" font-weight="400">name</text><text x="1192" y="420" font-size="13" fill="#4A5462">varchar(10)</text><text x="1292" y="420" font-size="13">科目名</text>
+<line x1="1020" y1="430" x2="1400" y2="430" stroke="#D5DDE7"/>
+<text x="1034" y="450" font-size="12" font-weight="700" fill="#2F5488"></text><text x="1066" y="450" font-size="14" font-weight="400">sort</text><text x="1192" y="450" font-size="13" fill="#4A5462">smallint</text><text x="1292" y="450" font-size="13">並び順</text>
+<line x1="1020" y1="460" x2="1400" y2="460" stroke="#D5DDE7"/>
+<text x="1034" y="480" font-size="12" font-weight="700" fill="#2F5488"></text><text x="1066" y="480" font-size="14" font-weight="400">created_at</text><text x="1192" y="480" font-size="13" fill="#4A5462">datetime</text><text x="1292" y="480" font-size="13">作成日時</text>
+<line x1="1020" y1="490" x2="1400" y2="490" stroke="#D5DDE7"/>
+<text x="1034" y="510" font-size="12" font-weight="700" fill="#2F5488"></text><text x="1066" y="510" font-size="14" font-weight="400">updated_at</text><text x="1192" y="510" font-size="13" fill="#4A5462">datetime</text><text x="1292" y="510" font-size="13">更新日時</text>
+<g fill="none" stroke="#4A5462" stroke-width="1.6">
+<path d="M420 95.0H475V235.0H530"/>
+<path d="M429 88.0V102.0M435 88.0V102.0"/>
+<path d="M530 228.0L517 235.0L530 242.0"/><circle cx="512" cy="235.0" r="5" fill="#fff"/>
+<path d="M1020 95.0H965V265.0H910"/>
+<path d="M1011 88.0V102.0M1005 88.0V102.0"/>
+<path d="M910 258.0L923 265.0L910 272.0"/><circle cx="928" cy="265.0" r="5" fill="#fff"/>
+<path d="M1020 385.0H965V295.0H910"/>
+<path d="M1011 378.0V392.0M1005 378.0V392.0"/>
+<path d="M910 288.0L923 295.0L910 302.0"/><circle cx="928" cy="295.0" r="5" fill="#fff"/>
+</g></svg>

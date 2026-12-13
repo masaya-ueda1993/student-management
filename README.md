@@ -29,6 +29,27 @@
 
 フレームワークは使わず、データベースへの接続（PDO）、ログイン、入力チェック、CSRF 対策のトークン、画像アップロードを実装しています。
 
+## 設計
+
+作り始める前に、画面機能一覧、画面のモックアップ、テーブル設計書、ER図を作りました。
+
+### 画面
+
+生徒一覧と生徒の詳細を、モックアップと完成した画面で並べています。
+
+| モックアップ | 完成した画面 |
+|---|---|
+| ![生徒一覧のモックアップ](docs/images/mockup-student-list.png) | ![生徒一覧](docs/images/student-list.png) |
+| ![生徒の詳細のモックアップ](docs/images/mockup-student-detail.png) | ![生徒の詳細と成績](docs/images/student-detail.png) |
+
+ほかの画面のモックアップ：[ログイン](docs/images/mockup-login.png)・[生徒情報の入力](docs/images/mockup-student-form.png)・[入力内容の確認](docs/images/mockup-student-confirm.png)
+
+### データベース
+
+完成したアプリに合わせたER図です。点数（scores）は、どの生徒の・どのテストの・どの科目の点数かを、3つの外部キーで表しています。
+
+![ER図](docs/images/er-diagram.svg)
+
 ## 工夫したところ
 
 フレームワークを使わずに作ったため、安全対策を自分で書き足しました。
